@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dakar Découverte</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-stone-50 text-stone-800">
+
+  <!-- Navigation -->
+  <header class="bg-white shadow">
+    <nav class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-4 py-4 sm:flex-row">
+      <a href="index.html" class="text-xl font-bold text-orange-600">Dakar Découverte</a>
+      <div class="flex gap-4">
+        <a href="lieux.html" class="rounded px-3 py-2 hover:bg-orange-100 focus:outline-none focus:ring-2 focus:ring-orange-400">Les lieux</a>
+        <a href="proposer.html" class="rounded px-3 py-2 hover:bg-orange-100 focus:outline-none focus:ring-2 focus:ring-orange-400">Proposer un lieu</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Présentation -->
+  <section class="bg-orange-500 px-4 py-16 text-center text-white">
+    <h1 class="text-3xl font-bold md:text-5xl">Découvrez Dakar</h1>
+    <p class="mx-auto mt-4 max-w-2xl text-lg">
+      Trouvez des lieux culturels, des espaces de loisirs, des sites naturels
+      et de bonnes adresses de restauration dans la région de Dakar.
+    </p>
+    <div class="mt-8 flex flex-col justify-center gap-4 sm:flex-row">
+      <a href="lieux.html" class="rounded-lg bg-white px-6 py-3 font-semibold text-orange-600 hover:bg-orange-100 focus:outline-none focus:ring-4 focus:ring-orange-200">Voir les lieux</a>
+      <a href="proposer.html" class="rounded-lg border-2 border-white px-6 py-3 font-semibold hover:bg-orange-600 focus:outline-none focus:ring-4 focus:ring-orange-200">Proposer un lieu</a>
+    </div>
+  </section>
+
+  <!-- Lieux à la une -->
+  <section class="mx-auto max-w-6xl px-4 py-12">
+    <h2 class="mb-8 text-2xl font-bold">À ne pas manquer</h2>
+    <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+
+      <article class="overflow-hidden rounded-lg bg-white shadow">
+        <img src="https://placehold.co/600x400" alt="Monument de la Renaissance africaine" class="h-48 w-full object-cover">
+        <div class="p-4">
+          <span class="text-sm font-semibold text-orange-600">Culture</span>
+          <h3 class="text-lg font-bold">Monument de la Renaissance africaine</h3>
+          <p class="mt-2 text-sm text-stone-600">Statue monumentale offrant une vue sur la ville et l'océan.</p>
+        </div>
+      </article>
+
+      <article class="overflow-hidden rounded-lg bg-white shadow">
+        <img src="https://placehold.co/600x400" alt="Île de Gorée" class="h-48 w-full object-cover">
+        <div class="p-4">
+          <span class="text-sm font-semibold text-orange-600">Histoire</span>
+          <h3 class="text-lg font-bold">Île de Gorée</h3>
+          <p class="mt-2 text-sm text-stone-600">Île classée à l'UNESCO, chargée d'histoire, à quelques minutes en bateau.</p>
+        </div>
+      </article>
+
+      <article class="overflow-hidden rounded-lg bg-white shadow">
+        <img src="https://placehold.co/600x400" alt="Lac Rose" class="h-48 w-full object-cover">
+        <div class="p-4">
+          <span class="text-sm font-semibold text-orange-600">Nature</span>
+          <h3 class="text-lg font-bold">Lac Rose</h3>
+          <p class="mt-2 text-sm text-stone-600">Lac aux eaux rosées, réputé pour sa couleur et ses salines.</p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Pied de page -->
+  <footer class="bg-stone-800 py-6 text-center text-sm text-stone-300">
+    © 2026 Dakar Découverte
+  </footer>
+
+</body>
+</html>
