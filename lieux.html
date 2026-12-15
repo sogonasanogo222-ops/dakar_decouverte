@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Les lieux - Dakar Découverte</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-stone-50 text-stone-800">
+
+  <header class="bg-white shadow">
+    <nav class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-4 py-4 sm:flex-row">
+      <a href="index.html" class="text-xl font-bold text-orange-600">Dakar Découverte</a>
+      <div class="flex gap-4">
+        <a href="lieux.html" class="rounded bg-orange-100 px-3 py-2 font-semibold">Les lieux</a>
+        <a href="proposer.html" class="rounded px-3 py-2 hover:bg-orange-100 focus:outline-none focus:ring-2 focus:ring-orange-400">Proposer un lieu</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="mx-auto max-w-6xl px-4 py-10">
+    <h1 class="text-3xl font-bold">Les lieux à découvrir</h1>
+
+    <!-- Recherche et filtre (mise en forme seulement, Angular les rendra actifs) -->
+    <div class="mt-6 flex flex-col gap-4 sm:flex-row">
+      <input type="search" placeholder="Rechercher un lieu par son nom"
+        class="w-full rounded-lg border border-stone-300 bg-white px-4 py-2 focus:outline-none focus:ring-2 focus:ring-orange-400 sm:flex-1">
+      <select class="rounded-lg border border-stone-300 bg-white px-4 py-2 focus:outline-none focus:ring-2 focus:ring-orange-400">
+        <option>Toutes les catégories</option>
+        <option>Culture</option>
+        <option>Histoire</option>
+        <option>Nature</option>
+        <option>Loisirs</option>
+        <option>Restauration</option>
+      </select>
+    </div>
+
+    <!-- Grille de cartes -->
+    <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+
+      <article class="flex flex-col overflow-hidden rounded-lg bg-white shadow transition hover:shadow-lg">
+        <img src="https://placehold.co/600x400?text=Monument" alt="Monument de la Renaissance africaine" class="h-48 w-full object-cover">
+        <div class="flex flex-1 flex-col p-4">
+          <span class="text-sm font-semibold text-orange-600">Culture</span>
+          <h2 class="text-lg font-bold">Monument de la Renaissance africaine</h2>
+          <p class="text-sm text-stone-500">Ouakam</p>
+          <p class="mt-2 flex-1 text-sm text-stone-600">Statue monumentale offrant une vue sur la ville et l'océan.</p>
+          <a href="lieu.html" class="mt-4 inline-block rounded bg-orange-500 px-4 py-2 text-center font-semibold text-white hover:bg-orange-600 focus:outline-none focus:ring-4 focus:ring-orange-200">Voir la fiche</a>
+        </div>
+      </article>
+
+      <article class="flex flex-col overflow-hidden rounded-lg bg-white shadow transition hover:shadow-lg">
+        <img src="https://placehold.co/600x400?text=Goree" alt="Île de Gorée" class="h-48 w-full object-cover">
+        <div class="flex flex-1 flex-col p-4">
+          <span class="text-sm font-semibold text-orange-600">Histoire</span>
+          <h2 class="text-lg font-bold">Île de Gorée</h2>
+          <p class="text-sm text-stone-500">Gorée</p>
+          <p class="mt-2 flex-1 text-sm text-stone-600">Île classée à l'UNESCO, chargée d'histoire, à quelques minutes en bateau.</p>
+          <a href="lieu.html" class="mt-4 inline-block rounded bg-orange-500 px-4 py-2 text-center font-semibold text-white hover:bg-orange-600 focus:outline-none focus:ring-4 focus:ring-orange-200">Voir la fiche</a>
+        </div>
+      </article>
+
+      <article class="flex flex-col overflow-hidden rounded-lg bg-white shadow transition hover:shadow-lg">
+        <img src="https://placehold.co/600x400?text=Lac+Rose" alt="Lac Rose" class="h-48 w-full object-cover">
+        <div class="flex flex-1 flex-col p-4">
+          <span class="text-sm font-semibold text-orange-600">Nature</span>
+          <h2 class="text-lg font-bold">Lac Rose</h2>
+          <p class="text-sm text-stone-500">Niaga, Lac Rose</p>
+          <p class="mt-2 flex-1 text-sm text-stone-600">Lac aux eaux rosées, réputé pour sa couleur et ses salines.</p>
+          <a href="lieu.html" class="mt-4 inline-block rounded bg-orange-500 px-4 py-2 text-center font-semibold text-white hover:bg-orange-600 focus:outline-none focus:ring-4 focus:ring-orange-200">Voir la fiche</a>
+        </div>
+      </article>
+
+      <article class="flex flex-col overflow-hidden rounded-lg bg-white shadow transition hover:shadow-lg">
+        <img src="https://placehold.co/600x400?text=Musee" alt="Musée des Civilisations noires" class="h-48 w-full object-cover">
+        <div class="flex flex-1 flex-col p-4">
+          <span class="text-sm font-semibold text-orange-600">Culture</span>
+          <h2 class="text-lg font-bold">Musée des Civilisations noires</h2>
+          <p class="text-sm text-stone-500">Plateau</p>
+          <p class="mt-2 flex-1 text-sm text-stone-600">Musée consacré aux cultures et aux civilisations du monde noir.</p>
+          <a href="lieu.html" class="mt-4 inline-block rounded bg-orange-500 px-4 py-2 text-center font-semibold text-white hover:bg-orange-600 focus:outline-none focus:ring-4 focus:ring-orange-200">Voir la fiche</a>
+        </div>
+      </article>
+
+      <article class="flex flex-col overflow-hidden rounded-lg bg-white shadow transition hover:shadow-lg">
+        <img src="https://placehold.co/600x400?text=Ngor" alt="Plage de Ngor" class="h-48 w-full object-cover">
+        <div class="flex flex-1 flex-col p-4">
+          <span class="text-sm font-semibold text-orange-600">Loisirs</span>
+          <h2 class="text-lg font-bold">Plage de Ngor</h2>
+          <p class="text-sm text-stone-500">Ngor</p>
+          <p class="mt-2 flex-1 text-sm text-stone-600">Plage prisée pour la baignade, la détente et les sports nautiques.</p>
+          <a href="lieu.html" class="mt-4 inline-block rounded bg-orange-500 px-4 py-2 text-center font-semibold text-white hover:bg-orange-600 focus:outline-none focus:ring-4 focus:ring-orange-200">Voir la fiche</a>
+        </div>
+      </article>
+
+      <article class="flex flex-col overflow-hidden rounded-lg bg-white shadow transition hover:shadow-lg">
+        <img src="https://placehold.co/600x400?text=Soumbedioune" alt="Soumbédioune" class="h-48 w-full object-cover">
+        <div class="flex flex-1 flex-col p-4">
+          <span class="text-sm font-semibold text-orange-600">Restauration</span>
+          <h2 class="text-lg font-bold">Soumbédioune</h2>
+          <p class="text-sm text-stone-500">Corniche Ouest</p>
+          <p class="mt-2 flex-1 text-sm text-stone-600">Marché de pêcheurs et artisans, connu pour son poisson grillé.</p>
+          <a href="lieu.html" class="mt-4 inline-block rounded bg-orange-500 px-4 py-2 text-center font-semibold text-white hover:bg-orange-600 focus:outline-none focus:ring-4 focus:ring-orange-200">Voir la fiche</a>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="mt-8 bg-stone-800 py-6 text-center text-sm text-stone-300">
+    © 2026 Dakar Découverte
+  </footer>
+
+</body>
+</html>
